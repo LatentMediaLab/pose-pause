@@ -1,0 +1,45 @@
+# TouchDesigner
+*.toe.bak
+Backup/
+*.toeNNN
+*.tox.bak
+
+# Cache
+.local/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Arduino
+build/
+*.hex
+*.elf
+*.bin
+
+# IDE
+.vscode/
+.cache/
+
+# OS
+.DS_Store
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
